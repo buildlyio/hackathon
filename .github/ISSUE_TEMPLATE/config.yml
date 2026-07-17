@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Buildly
+    url: https://www.buildly.io/
+    about: Learn about the Buildly ecosystem.
+  - name: Buildly GitHub
+    url: https://github.com/buildlyio
+    about: Explore Buildly open source repositories.

@@ -1,0 +1,53 @@
+name: AI or MCP task
+description: Create a scoped task for bb-agent MCP or another AI developer tool.
+title: "[AI Task]: "
+labels: ["ai", "mcp", "implementation"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should the agent or AI tool accomplish?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Product, design, or technical context the agent needs.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Files, folders, services, or docs in scope.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      value: |
+        - Follow existing repository patterns.
+        - Keep changes small and reviewable.
+        - Do not add dependencies unless necessary.
+        - Do not commit secrets or private data.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification
+      description: Tests, commands, screenshots, or manual checks required.
+    validations:
+      required: true
