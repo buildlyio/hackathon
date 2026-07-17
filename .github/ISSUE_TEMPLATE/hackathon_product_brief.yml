@@ -1,0 +1,55 @@
+name: Hackathon product brief
+description: Define a team product idea, build plan, and demo path.
+title: "[Product Brief]: "
+labels: ["hackathon", "product", "planning"]
+body:
+  - type: input
+    id: product_name
+    attributes:
+      label: Product name
+      placeholder: "Example: Mentor Match"
+    validations:
+      required: true
+  - type: textarea
+    id: user_problem
+    attributes:
+      label: User and problem
+      description: Who is the user, what problem do they have, and when does it happen?
+    validations:
+      required: true
+  - type: textarea
+    id: promise
+    attributes:
+      label: Product promise
+      description: Write one sentence that explains the value of the product.
+    validations:
+      required: true
+  - type: textarea
+    id: demo_path
+    attributes:
+      label: Demo path
+      description: List the steps the team will show during demo day.
+      placeholder: |
+        1. User opens...
+        2. User does...
+        3. Product shows...
+    validations:
+      required: true
+  - type: textarea
+    id: tools
+    attributes:
+      label: Tools and components
+      description: List Buildly tools, open source components, AI coding tools, and MCP tools.
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      value: |
+        - [ ] Product brief is complete.
+        - [ ] User flow is sketched.
+        - [ ] Implementation issues are created.
+        - [ ] README is updated.
+    validations:
+      required: true
